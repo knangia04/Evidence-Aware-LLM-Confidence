@@ -68,8 +68,6 @@ Install the project's Python dependencies (including PyTorch, Transformers, scik
 
 The orchestration entry point is `evaluation/run_benchmark.py`. Analysis scripts reside in `evaluation/analysis/` and can be invoked as Python modules from the repository root, subject to their expected input files. The experiment uses a random seed for the question-grouped split.
 
-**Note:** The `results/` directory—including generated claims, model scores, annotations, calibration outputs, and figures—is intentionally not published. The source code is provided, but reproducing the reported metrics requires regenerating the intermediate data and conducting the evidence-label review. The data and results are not automatically recreated by cloning this repository.
-
 ## Limitations
 
 This is a small, controlled benchmark drawn from 100 HotpotQA questions, with synthetically constructed missing and contradictory evidence. Reference labels involved annotation/review and may reflect annotation subjectivity; the annotation process should not be interpreted as independent gold-standard labeling without further validation. Results from a single held-out split do not establish generalization to real-world retrieval failures.
