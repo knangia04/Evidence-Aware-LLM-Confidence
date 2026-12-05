@@ -64,9 +64,9 @@ evaluation/
 
 ## Setup and reproducibility
 
-Install the project's Python dependencies (including PyTorch, Transformers, scikit-learn, NumPy, Matplotlib, and the OpenAI-compatible API client) in a compatible Python environment. Configure the LLM provider credentials using local environment variables; **never commit API keys**.
+Install the project's Python dependencies (including PyTorch, Transformers, scikit-learn, NumPy, Matplotlib, and the OpenAI-compatible API client) in a compatible Python environment. Configure the LLM provider credentials using local environment variables.
 
-The orchestration entry point is `evaluation/run_benchmark.py`. Analysis scripts reside in `evaluation/analysis/` and can be invoked as Python modules from the repository root, subject to their expected input files. The experiment uses random seed **42** for the question-grouped split.
+The orchestration entry point is `evaluation/run_benchmark.py`. Analysis scripts reside in `evaluation/analysis/` and can be invoked as Python modules from the repository root, subject to their expected input files. The experiment uses a random seed for the question-grouped split.
 
 **Note:** The `results/` directory—including generated claims, model scores, annotations, calibration outputs, and figures—is intentionally not published. The source code is provided, but reproducing the reported metrics requires regenerating the intermediate data and conducting the evidence-label review. The data and results are not automatically recreated by cloning this repository.
 
