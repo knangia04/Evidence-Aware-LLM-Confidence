@@ -1,4 +1,4 @@
-# Evidence-Aware LLM Confidence
+# Can LLMs Recognize Missing Evidence?
 ### CS 388: Natural Language Processing | UT Austin | Fall 2026
 
 **Evaluating whether confidence reflects the evidence available, not merely whether an answer sounds correct.**
